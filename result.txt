@@ -1,0 +1,47 @@
+HEADLINE: Across 200 antibodies that SAbDab2 solves twice, with the same VH and the same CDR-H3 in two different X-ray entries at 2.8 angstrom or better, the CDR-H3 backbone moves a median 0.40 and mean 0.74 angstrom between the two crystals after framework superposition (framework itself 0.32 angstrom), 18% of pairs exceed 1.0 angstrom and 8% exceed 2.0, so a single reference structure carries that much irreducible disagreement before any predictor is scored against it.
+
+A. Reproducing the SAbDab2 counts from the summary table
+antibody instances: 23385 (database reports 23385)
+PDB entries: 11943 (database reports 11943)
+distinct antibodies: 7101 (database reports 7101 SAbDab2 entries)
+instances with an antigen: 20936 (database reports 20936)
+instances per distinct antibody: 3.29
+
+B. Crystal to crystal spread of CDR-H3 for the same antibody
+antibodies with two or more X-ray entries at 2.8 angstrom or better, same VH and same CDR-H3: 743
+pairs measured: 200
+pairs dropped because the VH frameworks did not superpose within 1.5 angstrom (mapping or assembly artefacts): 1
+CDR-H3 CA RMSD: median 0.40, mean 0.74, sd 1.08, 90th percentile 1.62, max 7.67
+framework CA RMSD over the same pairs: median 0.32, mean 0.38
+pairs above 1.0 angstrom: 37 of 200 (18%)
+pairs above 2.0 angstrom: 16 of 200 (8%)
+
+C. Where the movement sits
+  both structures antigen bound      n=140  median 0.34  mean 0.63
+  one bound one free                 n= 55  median 0.61  mean 1.07
+  both free                          n=  5  median 0.26  mean 0.24
+  CDR-H3 of 15 residues or more      n= 70  median 0.51  mean 0.73
+  CDR-H3 shorter than 15 residues    n=130  median 0.35  mean 0.75
+CDR-H3 length against RMSD: Spearman rho 0.20, p 0.0048
+
+antibody  entries  H3 length  worst resolution  H3 RMSD  framework RMSD
+  sabdab2_H013RL00YP 4zfo/9gp2  13   1.97     7.67     0.51
+  sabdab2_H00T9L0000 4m3k/4m3j  14   1.95     7.08     0.89
+  sabdab2_H00RVL00NX 5zmj/4eow  20   1.97     6.27     0.59
+  sabdab2_H020HL0000 6u50/6u52  14   1.90     5.17     0.81
+  sabdab2_H04DAL0000 8q78/8q6r  13   1.90     4.25     0.51
+  sabdab2_H00GFL00EH 7t0h/7t0g  13   1.53     3.64     0.54
+  sabdab2_H00VPL00PE 4tpr/4tqe  14   1.60     3.30     0.80
+  sabdab2_H006JL006F 1p7k/2fr4  13   1.95     3.07     0.31
+  sabdab2_H01QCL01D5 5x5x/9luk   9   1.95     2.91     0.79
+  sabdab2_H0085L007R 1ngz/1n7m   7   1.80     2.69     0.64
+  sabdab2_H02DJL01YB 6vi2/6xmi  23   1.51     2.36     0.18
+  sabdab2_H04Z5L03SX 9hv2/9hv9  22   1.80     2.34     0.67
+  sabdab2_H039BL0000 7r20/8qf5  12   1.50     2.16     0.51
+  sabdab2_H01M3L01AW 6b5m/6b5n  14   1.98     2.14     0.42
+  sabdab2_H00ZHL00VE 4jn2/4jn1  16   1.89     2.05     1.06
+  sabdab2_H000SL000R 1d5i/1d6v  13   2.00     2.01     0.30
+  sabdab2_H007TL007F 1q72/1qyg  12   1.81     1.73     0.17
+  sabdab2_H007SL007E 1oaq/1oau  13   1.80     1.67     0.34
+  sabdab2_H0329L0000 8qf4/8qf3  19   1.25     1.66     0.39
+  sabdab2_H00EZL0000 2xa3/7r73  20   1.76     1.64     0.98
